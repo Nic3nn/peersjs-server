@@ -1,0 +1,9 @@
+{
+  "name": "seal-slam-peerserver",
+  "version": "1.0.0",
+  "description": "Servidor de señalización PeerJS para Seal Slam Arena",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "peer": "^1.0.2" }
+}
